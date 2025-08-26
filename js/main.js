@@ -1,0 +1,14 @@
+$(function(){
+    $('ul').mouseenter(function(){
+        $('header').addClass('active')
+    })
+    $('header').mouseleave(function(){
+        $('header').removeClass('active')
+    })
+    $('ul').mouseenter(function(){
+        $('#list').addClass('active')
+    })
+    $('header').mouseleave(function(){
+        $('#list').removeClass('active')
+    })
+})

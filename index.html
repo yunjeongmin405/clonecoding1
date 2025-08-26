@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>다오기프트</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/daogiftclone.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <div class="wrap">
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+        <header>
+            <div class="r_qk_List flex fw hr">
+                <div class="cont cont01" style="display: block;">
+                    <div class="in flex fw vc hr on">
+                        <p class="img">
+                            <img src="images/r_qk_011.png" alt="구매하기 아이콘" style="width:45px">
+                            <span class="s_tt">구매하기</span>
+                        </p>
+                        <a href="https://www.daogift.co.kr/payments/book" class="tt">
+                            상품권 구매하기
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="inConts">
+                <div>
+                    <h1>
+                        <a href="https://www.daogift.co.kr/main"></a>
+                    </h1>
+                    <a href="javascript:openModal('voiceFishing');" class="voiceWrap">
+                        <div class="voiceWrap__imgBox">
+                            <img src="images/voice_icon.png" alt="voice_icon" title>
+                        </div>
+                        <p class="voiceWrap__txt">
+                            보이스피싱
+                            <br>
+                            <span>예방캠페인</span>
+                        </p>
+                    </a>
+                </div>
+                <div id="pcMenu">
+                    <ul id="list">
+                        <li style="z-index:999;">
+                            <a href="https://www.daogift.co.kr/payments/book" target="_self">
+                                <span>구매하기</span>
+                            </a>
+                            <ul class="gnbSub d2">
+                                <li>
+                                    <a href="https://www.daogift.co.kr/payments/book" target="_self">
+                                        <span>도서문화상품권</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_self">
+                                        <span>문화상품권</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_self">
+                                        <span>별풍선(오픈예정)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_self">
+                                        <span>모바일쿠폰</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li style="z-index:998">
+                            <a href="https://www.daogift.co.kr/user/login" target="_self">
+                                <span>내 쿠폰함</span>
+                            </a>
+                            <ul class="gnbSub d2">
+                                <li>
+                                    <a href="https://www.daogift.co.kr/user/login" target="_self">
+                                        <span>구매 내역</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li style="z-index:997">
+                            <a href="https://www.daogift.co.kr/info/buy" target="_self">
+                                <span>이용안내</span>
+                            </a>
+                            <ul class="gnbSub d2">
+                                <li>
+                                    <a href="https://www.daogift.co.kr/info/buy" target="_self">
+                                        <span>구매 방법</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/info/buy-history" target="_self">
+                                        <span>구매 내역</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/info/buy-cancel" target="_self">
+                                        <span>구매 취소</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/info/buy-goods" target="_self">
+                                        <span>구매 상품 확인</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/info/buy-use" target="_self">
+                                        <span>구매 상품 사용 방법</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li style="z-index:996;">
+                            <a href="https://www.daogift.co.kr/cs/main?id=0&limit=3" target="_self">
+                                <span>고객센터</span>
+                            </a>
+                            <ul class="gnbSub d2">
+                                <li>
+                                    <a href="https://www.daogift.co.kr/cs/main?id=0&limit=3">
+                                        <span>1:1문의</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/cs/notice_list" target="_self">
+                                        <span>공지사항</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.daogift.co.kr/cs/cs_faq" target="_self">
+                                        <span>FAQ</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-utill">
+                    <div class="suaList notLogin">
+                        <a class="sua--items" href="https://www.daogift.co.kr/user/login">로그인</a>
+                        <a class="sua--items" href="https://www.daogift.co.kr/user/register/agree">회원가입</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section id="main-visual" class="sec sec1">
+                <div class="mainWrap">
+                    <div class="textBox">
+                        <h1>
+                            상품권과 모바일쿠폰을
+                            <br>
+                            더 쉽고, 저렴하게
+                        </h1>
+                        <p>
+                            업계 최저 수수료로 안전하고 편리하게
+                            상품권을 구매해 보세요.
+                        </p>
+                        <div class="btnBox">
+                            <a href="https://www.daogift.co.kr/payments/book">도서문화상품권</a>
+                            <a href="#">모바일쿠폰</a>
+                        </div>
+                    </div>
+                    <div class="imgBox">
+                        <video autoplay muted playsinline>
+                            <source src="images/daoKvVideo01.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </section>
+            <section class="sec sec2">
+                <div class="secWrap">
+                    <h2 class="secTitle">가장 인기 있는 상품을 추천해 드려요!</h2>
+                    <div class="secContent">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo1.png" alt="문화상품권">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo11.png" alt="도서문화상품권">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo2.png" alt="공차">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo4.png" alt="메가커피">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo3.png" alt="깐부치킨">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo5.png" alt="설빙">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo6.png" alt="할리스 커피">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo7.png" alt="양키캔들">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo8.png" alt="원할머니 보쌈 족발">
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="iconBox">
+                                        <img src="images/sec01Logo9.png" alt="아비꼬">
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="sec sec3">
+                <div class="secWrap">
+                    <h2 class="secTitle">
+                        서비스 이용에 도움이 필요하신가요?
+                    </h2>
+                    <div class="secContent">
+                        <ul>
+                            <li>
+                                <a href="https://www.daogift.co.kr/info/buy">
+                                    <div class="iconBox">
+                                        <img src="images/linkArrow.svg" alt="link 아이콘">
+                                    </div>
+                                    <div class="imgBox">
+                                        <img src="images/sec02Img01.png" alt="구매방법" title>
+                                    </div>
+                                    <div class="textBox">
+                                        <strong>구매방법</strong>
+                                        <p>
+                                            손쉬운 상품 구매 방법과<br>유의사항을 확인해 보세요.
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.daogift.co.kr/info/buy-history">
+                                    <div class="iconBox">
+                                        <img src="images/linkArrow.svg" alt="link 아이콘">
+                                    </div>
+                                    <div class="imgBox">
+                                        <img src="images/sec02Img02.png" alt="구매 내역 확인" title>
+                                    </div>
+                                    <div class="textBox">
+                                        <strong>구매 내역 확인</strong>
+                                        <p>
+                                            상품 구매 후 구매 내역과<br>재발송 방법을 확인해 보세요.
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.daogift.co.kr/info/buy-use">
+                                    <div class="iconBox">
+                                        <img src="images/linkArrow.svg" alt="link 아이콘">
+                                    </div>
+                                    <div class="imgBox">
+                                        <img src="images/sec02Img03.png" alt="구매 상품 사용 방법">
+                                    </div>
+                                    <div class="textBox">
+                                        <strong>구매 상품 사용 방법</strong>
+                                        <p>구매하신 상품 사용 가이드와<br>사용처를 확인해 보세요.</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="sec sec4">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slideBg slideone">
+                            <div class="secWrap">
+                                <div class="textBox">
+                                    <p>편리한 문화생활의 시작!</p>
+                                    <h2>
+                                        문화상품권은 오직
+                                        <br>
+                                        <span>다오기프트</span>에서 만나보세요!
+                                    </h2>
+                                </div>
+                                <div class="imgBox">
+                                    <img src="images/sec04Img01.png" alt="문화상품권 이미지">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slideBg slidetwo">
+                            <div class="secWrap">
+                                <div class="textBox">
+                                    <p>다오기프트만의 특별한 서비스!</p>
+                                    <h2>
+                                        높은 결제 성공률!
+                                        <br>
+                                        문화상품권
+                                        <span>빠른 결제</span>로 구매해 보세요!
+                                    </h2>
+                                </div>
+                                <div class="imgBox">
+                                    <img src="images/sec04Img02.png" alt="문화상품권 이미지">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <script>
+                    var swiper = new Swiper(".mySwiper", {
+                        spaceBetween: 30,
+                        effect : 'fade',
+                        centeredSlides: true,
+                        autoplay: {
+                            delay: 4000,
+                            disableOnInteraction: false,
+                        },
+                        pagination: {
+                            el: ".swiper-pagination",
+                            clickable: true,
+                        },
+                        navigation: {
+                            nextEl: ".swiper-button-next",
+                            prevEl: ".swiper-button-prev",
+                        },
+                    });
+                </script>
+            </section>
+            <div class="sec sec5">
+                <div class="secWrap">
+                    <div class="secContent">
+                        <div class="leftBox">
+                            <div class="box qna">
+                                <a href="https://www.daogift.co.kr/cs/cs_faq">
+                                    <div class="iconBox">
+                                        <img src="images/linkArrow.svg" alt="화살표 아이콘">
+                                    </div>
+                                    <div class="imgBox">
+                                        <img src="images/ImageAssets_Main-FAQ.svg" alt title>
+                                    </div>
+                                    <div class="textBox">
+                                        <strong>자주 하는 질문</strong>
+                                        <p>
+                                           다오기프트 이것이 궁금해요!
+                                           <br>
+                                           자주 하시는 질문에 답해드립니다.
+                                        </p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box customerCenter">
+                                <div class="imgBox">
+                                    <img src="images/ImageAssets_Main-customer.svg" alt>
+                                </div>
+                                <div class="textBox">
+                                    <strong>
+                                        다오기프트 고객센터
+                                        <span>1660-0311</span>
+                                    </strong>
+                                    <p>평일 10:00~16:00 (주말ㆍ공휴일 휴무)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rightBox">
+                            <div class="iconBox">
+                                <a href="https://www.daogift.co.kr/cs/notice_list">
+                                    <img src="images/linkArrow.svg" alt="화살표 아이콘">
+                                </a>
+                            </div>
+                            <div class="notice">
+                                <div class="noticeTitle">
+                                    <strong>공지사항</strong>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <a href="https://www.daogift.co.kr/cs/notice_view?id=19">
+                                            <p class="title">2025년 6월 17일 서버점검 안내</p>
+                                            <p class="date">2025-06-16</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.daogift.co.kr/cs/notice_view?id=198">
+                                            <p class="title">2025년 6월 6일 현충일 고객센터 운영안내</p>
+                                            <p class="date">2025-05-30</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.daogift.co.kr/cs/notice_view?id=197">
+                                            <p class="title">2025년 6월 3일 선거일 고객센터 운영 안내</p>
+                                             <p class="date">2025-05-30</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.daogift.co.kr/cs/notice_view?id=196">
+                                            <p class="title">2025년 5월 30일 홈페이지 점검 안내</p>
+                                            <p class="date">2025-05-30</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.daogift.co.kr/cs/notice_view?id=195">
+                                            <p class="title">2025년 6월 1일 사이트 지연 안내</p>
+                                            <p class="date">2025-05-29</p>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="footerInner limite1780">
+                <div class="link">
+                    <a href="https://www.daogift.co.kr/footer/company">회사소개</a>
+                    <a href="https://www.daogift.co.kr/footer/agree">이용약관</a>
+                    <a href="https://www.daogift.co.kr/footer/prev" class="point">개인정보처리방침</a>
+                    <a href="https://www.daogift.co.kr/cs/main?id=0&limit=3">고객센터</a>
+                </div>
+                <div class="footerRight">
+                    <ul class="f_info">
+                        <li>(주)다오기프트</li>
+                        <li>대표자 : 김영민</li>
+                        <li>개인정보관리책임자 : 김영민</li>
+                        <li>대표번호 : 1660-0311</li>
+                        <li>이메일 : dao@daogift.co.kr</li>
+                        <li>주소 : 서울특별시 성동구 왕십리로 58, FORHU 209호 (성수동1가)</li>
+                        <li>사업자번호 : 469-88-02258</li>
+                        <li>통신판매업신고번호 : 2022-서울성동-01761</li>
+                        <li class="copy">Copyright © (주)다오기프트 INC. All Rights Reserved.</li>
+                    </ul>
+                    <div class="siteLogoMore">
+                        <div class="siteLogoMoreTop">
+                            <ul class="siteMore--List">
+                                <li class="siteMore--items">
+                                    <a href="https://www.ftc.go.kr/www/index.do" target="_blank">
+                                        <img src="images/img_ftc.png" alt="공정거래위원회" title>
+                                    </a>
+                                </li>
+                                <li class="siteMore--items">
+                                    <a href="https://www.fss.or.kr/fss/main/sub1voice.do?menuNo=200012" target="_blank">
+                                        <img src="images/img_fss.png" alt="금융감독원" title>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
